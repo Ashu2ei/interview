@@ -1,0 +1,59 @@
+--Arrays Questions--
+1--> Insert Interval
+2-->3Sum
+3-->2Sum
+4-->Product Of array except self
+5-->Combination Sum
+6-->Merge Intervals
+7-->Best Time to Buy and Sell Stock
+8-->Maximum Subarray: Find the contiguous subarray with the largest sum.
+9-->Container with mosth water
+10-->Longest Consecutive sequence
+
+-----------------------------Binary Search -----------------
+1-->Search in Rotated Sorted Array
+2-->Time Based key-value store
+
+
+-------------------------String-----------------------
+1-->Longest Substring without Repeating Characters
+2-->Minimum Window Substring
+
+----------------Linked Lists:
+Reverse Linked List: Reverse a singly linked list.
+Merge Two Sorted Lists: Merge two sorted linked lists.
+Remove Nth Node From End of List: Remove the nth node from the end of a linked list.
+LRU Cache: Design and implement an LRU (Least Recently Used) cache.
+Find the Duplicate Number: Find a duplicate number in an array of n+1 integers. 
+
+
+-----------------------Trees:
+Maximum Depth of Binary Tree: Find the maximum depth of a binary tree.
+Validate Binary Search Tree: Determine if a binary tree is a valid BST.
+Binary Tree Level Order Traversal: Perform a level order traversal of a binary tree.
+Serialize and Deserialize Binary Tree: Serialize and deserialize a binary tree. 
+Lowest common ancestor of a BST
+
+
+Graphs:
+1-->Clone Graph: Clone an undirected graph.
+2-->Number of Islands: Given a 2D grid representing a map, count the number of islands. 
+3-->Course Schedule
+4-->Rotting Orange
+5-->01 Matrix
+
+----------------------------DP--------------------------
+1-->climbing stairs
+2-->House Robber
+3-->Longest Pallindrome Substring
+
+
+
+--------------------------------Linked List
+1-->Reverse Linked list
+2-->Linked list cycle
+3-->merge two sorted list
+
+-----------------------Stack
+1-->Valid Parentheses
+2-->Daily Temperature

@@ -1,0 +1,31 @@
+Second larget salary
+SELECT DISTINCT salary
+FROM employee
+ORDER BY salary DESC
+LIMIT 1 OFFSET 1;
+
+######################################
+
+To find customers who placed more than 3 orders in the last 6 months, you can use a SQL query like this:
+SELECT customer_id
+FROM orders
+WHERE order_date >= CURRENT_DATE - INTERVAL '6 months'
+GROUP BY customer_id
+HAVING COUNT(*) > 3;
+
+############################################
+To find duplicate rows based on certain columns and delete all but one, you can follow these two steps:
+SELECT email, COUNT(*) as count
+FROM customers
+GROUP BY email
+HAVING COUNT(*) > 1;
+#########################################################
+Suppose you have a table employees with a column last_name, and you often search by last name:
+CREATE INDEX idx_lastname ON employees(last_name);
+######################################################
+
+About this project
+
+The Project FiveSigma PS - TEGO is - Implementing Professional Service package which will act as a middle layer between Client's Policy Admin System and 5Sigma's Claim Management System.
+This PS package will act as a bridge and will also be responsible for transforming payload from one format to another to communicate seamlessly between both the systems.
+The project is further extended to integrate with XERO as the Claims Accounting system for TEGO

@@ -1,0 +1,11 @@
+
+1--> https://medium.com/@amirm.lavasani/design-patterns-in-python-a-series-f502b7804ae5
+ --> Above Link contains all the tutorials for the design patterns
+
+2-->https://refactoring.guru/design-patterns/decorator/java/example#example-0
+ --> Above link contains all the design patterns in diffrent languages
+
+3-->https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/blob/main/Python/Python%20DSA%20Interviews.md
+    --> Above Link contains Data science course along with the python interview questions
+
+    

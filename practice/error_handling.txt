@@ -1,0 +1,11 @@
+Syntax and Usage
+Exception handling in Python is done using the try, except, else and finally blocks.
+
+try:
+      # Code that might raise an exception
+except SomeException:
+      # Code to handle the exception
+else:
+     # Code to run if no exception occurs
+finally:
+    # Code to run regardless of whether an exception occurs

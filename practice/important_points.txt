@@ -1,0 +1,49 @@
+1-->A lambda function, also known as an anonymous function, is a small, single-expression function without a name. 
+It's typically used for concise, one-time operations where defining a regular named function would be overkill
+
+---------------------------------------------------------------------------------------------------------
+2-->(filter, map, reduce)These three operations are paradigms of functional programming. 
+They allow one to write simpler, shorter code without needing to bother about intricacies like loops and branching.
+
+---------------------------------------------------------------------------------------------------------------
+3-->An iterable is any Python object capable of returning its members one at a time. It implements the __iter__() method.
+----------------------
+
+4-->An iterator is an object, which is used to iterate over an iterable object using the __next__() method. Iterators have the __next__() method,
+     which returns the next item of the object.
+        
+    my_list = [1, 2, 3]
+    my_iter = iter(my_list)  # my_iter is an iterator
+
+    print(next(my_iter))  # 1
+    print(next(my_iter))  # 2
+    print(next(my_iter))  # 3
+
+
+-----------------------------------------------------------------------
+
+
+5--> reduce
+reduce(func, iterable[, initial])
+import functools
+
+# Define a list of numbers
+numbers = [1, 2, 3, 4]
+
+# Use reduce to compute the product of list elements
+product = functools.reduce(lambda x, y: x * y, numbers)
+print("Product of list elements:", product)
+
+----------------------------------------------------
+6--> map
+map(fun, iter)
+
+----------------------------------------------------
+7-->filter(function, sequence)
+
+-------------------------------------------
+8-->lambda
+
+Syntax: lambda arguments : expression
+
+-----------------------------------------------------------------------
