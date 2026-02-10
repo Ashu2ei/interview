@@ -201,3 +201,23 @@ def flat(nested_dict,parent_key = ''):
             output[new_key] = v
     return output
 # print(flat(data))
+#####################################################
+
+def dic():
+    data = {'a': 1, 'b': 2, 'c': 3}
+    print(data.get('d', 5))
+# print(dic()) 
+
+########################################
+
+def check_anagram(str1, str2):
+    output = None
+    check = list(str1)
+    for data in str2:
+        if data in check:
+            output = True
+        else:
+            output = False
+            break
+    return output
+print(check_anagram('listen', 'silent'))

@@ -84,4 +84,38 @@ def flat(appe):
         else:
             output.append(data)
     return output
-print(flat(a))
+# print(flat(a))
+
+
+###########################################################################################################################################################
+from abc import ABC, abstractmethod
+
+class Vehicle:
+    def __init__(self, no_of_wheels, has_engine):
+        self.no_of_wheels = no_of_wheels
+        self.has_engine = has_engine
+    
+    def no_of_wheels(self):
+        return self.no_of_wheels
+    def has_engine(self):
+        return self.has_engine
+    
+class Car(Vehicle):
+    def __init__(self, no_of_wheels, has_engine):
+        super().__init__(no_of_wheels, has_engine)
+
+class Cycle(Vehicle):
+    def __init__(self, no_of_wheels):
+        super().__init__(no_of_wheels)
+    
+
+vehicle_obj = Vehicle(4, True)
+print(vehicle_obj.no_of_wheels, vehicle_obj.has_engine)
+car_obj = Car(4, True)
+print(car_obj.no_of_wheels, car_obj.has_engine)
+
+cycle_obj = Cycle(2, False)
+print(cycle_obj.no_of_wheels) # failing the liskov substitution principle as cycle does not have engine
+# to correct this we can use abstract class  or seprate the has engine method to another class
+
+#################################################################
